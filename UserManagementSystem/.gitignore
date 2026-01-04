@@ -1,0 +1,29 @@
+## ASP.NET Core ##
+bin/
+obj/
+
+## Rider / JetBrains ##
+.idea/
+*.sln.iml
+
+## User-specific files ##
+*.user
+*.rsuser
+
+## Build results ##
+[Dd]ebug/
+[Rr]elease/
+
+## macOS ##
+.DS_Store
+
+## Logs ##
+*.log
+
+## Environment files ##
+.env
+appsettings.Development.json
+
+## NuGet ##
+*.nupkg
+packages/
